@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "bun --hot src/api/index.ts",
     "start": "NODE_ENV=production bun src/api/index.ts",
-    "build": "bun run build.ts"
+    "build": "bun run build.ts",
+    "repair-data": "bun run scripts/repair-missing-data.ts"
   },
   "dependencies": {
     "@radix-ui/react-label": "^2.1.7",
