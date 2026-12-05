@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T23:51:48Z",
+  "title": "Rowbook design system",
+  "extensions": {
+    "colorMeta": {
+      "action": {
+        "role": "primary",
+        "displayName": "Plum action",
+        "tonalRamp": [
+          "oklch(15% 0.0887 323.0)",
+          "oklch(27% 0.0887 323.0)",
+          "oklch(38% 0.0887 323.0)",
+          "oklch(50% 0.0887 323.0)",
+          "oklch(61% 0.0887 323.0)",
+          "oklch(73% 0.0887 323.0)",
+          "oklch(84% 0.0887 323.0)",
+          "oklch(95% 0.0887 323.0)"
+        ]
+      },
+      "action-hover": {
+        "role": "primary",
+        "displayName": "Deep plum",
+        "tonalRamp": [
+          "oklch(15% 0.0747 320.9)",
+          "oklch(27% 0.0747 320.9)",
+          "oklch(38% 0.0747 320.9)",
+          "oklch(50% 0.0747 320.9)",
+          "oklch(61% 0.0747 320.9)",
+          "oklch(73% 0.0747 320.9)",
+          "oklch(84% 0.0747 320.9)",
+          "oklch(95% 0.0747 320.9)"
+        ]
+      },
+      "focus": {
+        "role": "primary",
+        "displayName": "Violet focus",
+        "tonalRamp": [
+          "oklch(15% 0.1174 321.8)",
+          "oklch(27% 0.1174 321.8)",
+          "oklch(38% 0.1174 321.8)",
+          "oklch(50% 0.1174 321.8)",
+          "oklch(61% 0.1174 321.8)",
+          "oklch(73% 0.1174 321.8)",
+          "oklch(84% 0.1174 321.8)",
+          "oklch(95% 0.1174 321.8)"
+        ]
+      },
+      "danger": {
+        "role": "primary",
+        "displayName": "Berry",
+        "tonalRamp": [
+          "oklch(15% 0.1264 11.5)",
+          "oklch(27% 0.1264 11.5)",
+          "oklch(38% 0.1264 11.5)",
+          "oklch(50% 0.1264 11.5)",
+          "oklch(61% 0.1264 11.5)",
+          "oklch(73% 0.1264 11.5)",
+          "oklch(84% 0.1264 11.5)",
+          "oklch(95% 0.1264 11.5)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Warm paper",
+        "tonalRamp": [
+          "oklch(15% 0.0086 84.6)",
+          "oklch(27% 0.0086 84.6)",
+          "oklch(38% 0.0086 84.6)",
+          "oklch(50% 0.0086 84.6)",
+          "oklch(61% 0.0086 84.6)",
+          "oklch(73% 0.0086 84.6)",
+          "oklch(84% 0.0086 84.6)",
+          "oklch(95% 0.0086 84.6)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Light paper",
+        "tonalRamp": [
+          "oklch(15% 0.0057 84.6)",
+          "oklch(27% 0.0057 84.6)",
+          "oklch(38% 0.0057 84.6)",
+          "oklch(50% 0.0057 84.6)",
+          "oklch(61% 0.0057 84.6)",
+          "oklch(73% 0.0057 84.6)",
+          "oklch(84% 0.0057 84.6)",
+          "oklch(95% 0.0057 84.6)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Dark ink",
+        "tonalRamp": [
+          "oklch(15% 0.0247 323.3)",
+          "oklch(27% 0.0247 323.3)",
+          "oklch(38% 0.0247 323.3)",
+          "oklch(50% 0.0247 323.3)",
+          "oklch(61% 0.0247 323.3)",
+          "oklch(73% 0.0247 323.3)",
+          "oklch(84% 0.0247 323.3)",
+          "oklch(95% 0.0247 323.3)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted ink",
+        "tonalRamp": [
+          "oklch(15% 0.0218 331.4)",
+          "oklch(27% 0.0218 331.4)",
+          "oklch(38% 0.0218 331.4)",
+          "oklch(50% 0.0218 331.4)",
+          "oklch(61% 0.0218 331.4)",
+          "oklch(73% 0.0218 331.4)",
+          "oklch(84% 0.0218 331.4)",
+          "oklch(95% 0.0218 331.4)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Ruled line",
+        "tonalRamp": [
+          "oklch(15% 0.0092 0.2)",
+          "oklch(27% 0.0092 0.2)",
+          "oklch(38% 0.0092 0.2)",
+          "oklch(50% 0.0092 0.2)",
+          "oklch(61% 0.0092 0.2)",
+          "oklch(73% 0.0092 0.2)",
+          "oklch(84% 0.0092 0.2)",
+          "oklch(95% 0.0092 0.2)"
+        ]
+      },
+      "plum": {
+        "role": "neutral",
+        "displayName": "Dark plum",
+        "tonalRamp": [
+          "oklch(15% 0.0522 316.6)",
+          "oklch(27% 0.0522 316.6)",
+          "oklch(38% 0.0522 316.6)",
+          "oklch(50% 0.0522 316.6)",
+          "oklch(61% 0.0522 316.6)",
+          "oklch(73% 0.0522 316.6)",
+          "oklch(84% 0.0522 316.6)",
+          "oklch(95% 0.0522 316.6)"
+        ]
+      },
+      "plum-light": {
+        "role": "neutral",
+        "displayName": "Light plum ink",
+        "tonalRamp": [
+          "oklch(15% 0.0269 323.9)",
+          "oklch(27% 0.0269 323.9)",
+          "oklch(38% 0.0269 323.9)",
+          "oklch(50% 0.0269 323.9)",
+          "oklch(61% 0.0269 323.9)",
+          "oklch(73% 0.0269 323.9)",
+          "oklch(84% 0.0269 323.9)",
+          "oklch(95% 0.0269 323.9)"
+        ]
+      },
+      "lavender": {
+        "role": "neutral",
+        "displayName": "Lavender paper",
+        "tonalRamp": [
+          "oklch(15% 0.0198 315.7)",
+          "oklch(27% 0.0198 315.7)",
+          "oklch(38% 0.0198 315.7)",
+          "oklch(50% 0.0198 315.7)",
+          "oklch(61% 0.0198 315.7)",
+          "oklch(73% 0.0198 315.7)",
+          "oklch(84% 0.0198 315.7)",
+          "oklch(95% 0.0198 315.7)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.0)",
+          "oklch(27% 0.0000 0.0)",
+          "oklch(38% 0.0000 0.0)",
+          "oklch(50% 0.0000 0.0)",
+          "oklch(61% 0.0000 0.0)",
+          "oklch(73% 0.0000 0.0)",
+          "oklch(84% 0.0000 0.0)",
+          "oklch(95% 0.0000 0.0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Year heading",
+        "purpose": "The blanket year and title."
+      },
+      "date": {
+        "displayName": "Next date",
+        "purpose": "The next unfinished row’s date."
+      },
+      "heading": {
+        "displayName": "Section heading",
+        "purpose": "Chart and reference headings."
+      },
+      "body": {
+        "displayName": "Body text",
+        "purpose": "Descriptions, controls and ledger text."
+      },
+      "label": {
+        "displayName": "Ledger label",
+        "purpose": "Column headings in the row log."
+      }
+    },
+    "motion": [
+      {
+        "name": "control-colors",
+        "value": "150ms ease",
+        "purpose": "Background and text color changes in buttons and background changes in the ledger. Reduced motion removes transitions."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "reference-stack",
+        "value": "800px"
+      },
+      {
+        "name": "overview-stack",
+        "value": "600px"
+      },
+      {
+        "name": "narrow-phone",
+        "value": "350px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Complete row button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Completes the next recorded row.",
+      "html": "<button type=\"button\" class=\"ds-complete\"><svg aria-hidden=\"true\" width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m20 6-11 11-5-5\"/></svg>Mark Row Complete</button>",
+      "css": ".ds-complete{display:inline-flex;justify-content:center;align-items:center;gap:8px;min-height:44px;padding:10px 15px;border:1px solid transparent;border-radius:9px;color:white;background:var(--action,#58305d);font: 680 0.9375rem/1.45 'Segoe UI',system-ui,sans-serif;transition:background-color 150ms ease,color 150ms ease;cursor:pointer}.ds-complete:hover:not([aria-disabled=true]){background:var(--action-hover,#432449)}.ds-complete[aria-disabled=true]{background:#69536f;cursor:default}.ds-complete:focus-visible{outline:2px solid var(--focus,#784181);outline-offset:3px}@media(max-width:600px){.ds-complete{width:100%}}@media(prefers-reduced-motion:reduce){.ds-complete{transition:none}}"
+    },
+    {
+      "name": "Retry button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Retries a failed load or save.",
+      "html": "<button type=\"button\" class=\"ds-retry\">Try Again</button>",
+      "css": ".ds-retry{min-height:44px;padding:8px 13px;border:1px solid var(--line,#ded6d8);border-radius:9px;background:var(--surface,#fffdf9);color:var(--ink,#2c222d);font: 680 0.9375rem/1.45 'Segoe UI',system-ui,sans-serif;transition:background-color 150ms ease,color 150ms ease;cursor:pointer}.ds-retry:hover{background:var(--lavender,#efe6f3)}.ds-retry:focus-visible{outline:2px solid var(--focus,#784181);outline-offset:3px}@media(prefers-reduced-motion:reduce){.ds-retry{transition:none}}"
+    },
+    {
+      "name": "Month arrow",
+      "kind": "button",
+      "refersTo": "month-step",
+      "description": "Moves to an adjacent recorded month.",
+      "html": "<button type=\"button\" aria-label=\"Previous Month\" class=\"ds-arrow\"><svg aria-hidden=\"true\" width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m15 18-6-6 6-6\"/></svg></button>",
+      "css": ".ds-arrow{box-sizing:border-box;display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid var(--line,#ded6d8);border-radius:9px;background:var(--surface,#fffdf9);color:var(--ink,#2c222d);transition:background-color 150ms ease,color 150ms ease;cursor:pointer}.ds-arrow:hover:not(:disabled){background:var(--lavender,#efe6f3)}.ds-arrow:disabled{color:#92848f;background:#f4efef;cursor:default}.ds-arrow:focus-visible{outline:2px solid var(--focus,#784181);outline-offset:3px}@media(prefers-reduced-motion:reduce){.ds-arrow{transition:none}}"
+    },
+    {
+      "name": "Month picker",
+      "kind": "input",
+      "refersTo": "month-picker",
+      "description": "Shows and selects a recorded month through a native select.",
+      "html": "<div class=\"ds-picker\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M8 2v4m8-4v4M3 10h18m-13 6h2m4 0h2\"/><rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"/></svg><select aria-label=\"Choose Month\"><option>January</option><option>February</option><option>March</option></select><svg aria-hidden=\"true\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m6 9 6 6 6-6\"/></svg></div>",
+      "css": ".ds-picker{position:relative;display:inline-block}.ds-picker svg{position:absolute;top:50%;left:11px;transform:translateY(-50%);color:var(--muted,#675b65);pointer-events:none}.ds-picker svg:last-child{left:auto;right:9px}.ds-picker select{appearance:none;height:44px;max-width:100%;padding-inline:33px 28px;border:1px solid var(--line,#ded6d8);border-radius:9px;background:var(--surface,#fffdf9);color:var(--ink,#2c222d);font:650 0.875rem/1.45 'Segoe UI',system-ui,sans-serif;cursor:pointer}.ds-picker select:focus-visible{outline:2px solid var(--focus,#784181);outline-offset:3px}"
+    },
+    {
+      "name": "Masthead navigation",
+      "kind": "nav",
+      "description": "Links directly to the Row Log and Yarn Key when the reference sections stack.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Blanket Tracker\"><a href=\"#row-log\">Row Log</a><a href=\"#yarn-key\">Yarn Key</a></nav>",
+      "css": ".ds-nav{display:none;align-items:center;gap:28px;color:var(--muted,#675b65);font:650 0.875rem/1.45 'Segoe UI',system-ui,sans-serif}.ds-nav a{display:grid;place-items:center;min-height:44px;color:inherit;text-decoration:none;text-underline-offset:0.24em}.ds-nav a:hover{color:var(--action,#58305d);text-decoration:underline}.ds-nav a:focus-visible{outline:2px solid var(--focus,#784181);outline-offset:3px}@media(max-width:800px){.ds-nav{display:flex}}@media(max-width:600px){.ds-nav{gap:12px;flex-wrap:wrap;justify-content:flex-end}}@media(max-width:350px){.ds-nav{gap:8px}}"
+    },
+    {
+      "name": "Next row label",
+      "kind": "chip",
+      "description": "Identifies the next incomplete date in the row log.",
+      "html": "<span class=\"ds-next-label\">Next</span>",
+      "css": ".ds-next-label{display:inline-block;padding:2px 6px;border-radius:5px;background:#e4d3eb;color:var(--action,#58305d);font:700 0.75rem/1.45 'Segoe UI',system-ui,sans-serif}@media(max-width:600px){.ds-next-label{padding-inline:4px}}"
+    },
+    {
+      "name": "Next row panel",
+      "kind": "card",
+      "refersTo": "next-row",
+      "description": "Keeps the date, yarn name, daily high and primary action together.",
+      "html": "<section class=\"ds-next-row\" aria-label=\"Up Next\"><h2>Up Next</h2><p class=\"ds-next-date\"><time datetime=\"2026-01-15\">January 15</time></p><p class=\"ds-next-detail\"><span class=\"ds-next-swatch\" aria-hidden=\"true\"></span>Dark Green <span class=\"ds-next-high\">39°F</span></p><button type=\"button\"><svg aria-hidden=\"true\" width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m20 6-11 11-5-5\"/></svg>Mark Row Complete</button></section>",
+      "css": ".ds-next-row{display:flex;flex-direction:column;align-items:flex-start;padding:23px 26px;border-radius:var(--radius,16px);background:var(--lavender,#efe6f3);color:var(--ink,#2c222d);font: 400 1rem/1.45 'Segoe UI',system-ui,sans-serif;}.ds-next-row h2{margin:0;color:var(--action,#58305d);font-size:0.9375rem;font-weight:720;letter-spacing:-0.023em}.ds-next-date{margin:12px 0 0;font:400 2.7rem/1.04 Georgia,'Times New Roman',serif;letter-spacing:-0.04em}.ds-next-detail{display:flex;align-items:center;gap:8px;margin:12px 0 19px;font-size:0.9375rem;font-weight:650}.ds-next-swatch{width:16px;height:16px;border:1px solid #2c222d30;border-radius:5px;background:#006400}.ds-next-high{padding-inline-start:9px;border-inline-start:1px solid #ccbccf;color:var(--muted,#675b65)}.ds-next-row button{display:inline-flex;justify-content:center;align-items:center;gap:8px;min-height:44px;padding:10px 15px;border:1px solid transparent;border-radius:9px;color:white;background:var(--action,#58305d);font: 680 0.9375rem/1.45 'Segoe UI',system-ui,sans-serif;transition:background-color 150ms ease,color 150ms ease;cursor:pointer}.ds-next-row button:hover{background:var(--action-hover,#432449)}.ds-next-row button:focus-visible{outline:2px solid var(--focus,#784181);outline-offset:3px}@media(max-width:800px){.ds-next-row{padding-inline:19px}}@media(max-width:600px){.ds-next-row{padding:16px}.ds-next-date{margin-top:6px;font-size:2.25rem}.ds-next-detail{margin-block:8px 13px}.ds-next-row button{width:100%}}@media(prefers-reduced-motion:reduce){.ds-next-row button{transition:none}}"
+    },
+    {
+      "name": "Blanket preview",
+      "kind": "custom",
+      "refersTo": "blanket-preview",
+      "description": "Shows yarn stripes and completion across the twelve calendar months.",
+      "html": "<section class=\"ds-preview\" aria-label=\"Blanket Progress\"><div class=\"ds-preview-head\"><h2>Blanket Progress</h2><p><strong>16</strong> rows to catch up!</p></div><div class=\"ds-chart\" aria-hidden=\"true\"><div class=\"ds-month\"><div class=\"ds-strands\"><span style=\"background:#006400\"></span><span style=\"background:#FFB6C1\"></span><span style=\"background:#FFD700\"></span><span style=\"background:#9370DB\"></span><span style=\"background:#40E0D0\"></span><span style=\"background:#FF6600\"></span><span style=\"background:#800080\"></span><span style=\"background:#FF69B4\"></span><span style=\"background:#006400\"></span><span style=\"background:#FFB6C1\"></span><span style=\"background:#FFD700\"></span><span style=\"background:#9370DB\"></span><span style=\"background:#40E0D0\"></span><span style=\"background:#FF6600\"></span><span style=\"background:#800080\"></span><span style=\"background:#FF69B4\"></span><span style=\"background:#006400\"></span><span style=\"background:#FFB6C1\"></span><span style=\"background:#FFD700\"></span><span style=\"background:#9370DB\"></span><span style=\"background:#40E0D0\"></span><span style=\"background:#FF6600\"></span><span style=\"background:#800080\"></span></div><span>Jan</span></div><div class=\"ds-month\"><div class=\"ds-strands\"><span style=\"background:#9370DB\"></span><span style=\"background:#FF69B4\"></span><span style=\"background:#9370DB\"></span><span style=\"background:#FF69B4\"></span><span style=\"background:#9370DB\"></span><span style=\"background:#FF69B4\"></span><span class=\"ds-incomplete\" style=\"background:#9370DB\"></span><span class=\"ds-incomplete\" style=\"background:#FF69B4\"></span><span class=\"ds-incomplete\" style=\"background:#9370DB\"></span><span class=\"ds-incomplete\" style=\"background:#FF69B4\"></span><span class=\"ds-incomplete\" style=\"background:#9370DB\"></span><span class=\"ds-incomplete\" style=\"background:#FF69B4\"></span><span class=\"ds-incomplete\" style=\"background:#9370DB\"></span><span class=\"ds-incomplete\" style=\"background:#FF69B4\"></span><span class=\"ds-incomplete\" style=\"background:#9370DB\"></span><span class=\"ds-incomplete\" style=\"background:#FF69B4\"></span><span class=\"ds-incomplete\" style=\"background:#9370DB\"></span></div><span>Feb</span></div><div class=\"ds-month\"><div class=\"ds-strands\"><span class=\"ds-incomplete\" style=\"background:#800080\"></span><span class=\"ds-incomplete\" style=\"background:#FF6600\"></span><span class=\"ds-incomplete\" style=\"background:#40E0D0\"></span><span class=\"ds-incomplete\" style=\"background:#9370DB\"></span><span class=\"ds-incomplete\" style=\"background:#FFD700\"></span></div><span>Mar</span></div><div class=\"ds-month\"><div class=\"ds-strands\"></div><span>Apr</span></div><div class=\"ds-month\"><div class=\"ds-strands\"></div><span>May</span></div><div class=\"ds-month\"><div class=\"ds-strands\"></div><span>Jun</span></div><div class=\"ds-month\"><div class=\"ds-strands\"></div><span>Jul</span></div><div class=\"ds-month\"><div class=\"ds-strands\"></div><span>Aug</span></div><div class=\"ds-month\"><div class=\"ds-strands\"></div><span>Sep</span></div><div class=\"ds-month\"><div class=\"ds-strands\"></div><span>Oct</span></div><div class=\"ds-month\"><div class=\"ds-strands\"></div><span>Nov</span></div><div class=\"ds-month\"><div class=\"ds-strands\"></div><span>Dec</span></div></div></section>",
+      "css": ".ds-preview{padding:23px 26px;border-radius:var(--radius,16px);background:var(--surface,#fffdf9);color:var(--ink,#2c222d);border:1px solid var(--line,#ded6d8);font: 400 1rem/1.45 'Segoe UI',system-ui,sans-serif;}.ds-preview h2,.ds-preview p{margin:0}.ds-preview h2{font-size:1.25rem;font-weight:720;letter-spacing:-0.023em}.ds-preview-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 13px}.ds-preview-head{align-items:baseline;column-gap:16px}.ds-preview-head p{color:var(--muted,#675b65);font-size:0.8125rem}.ds-preview-head p{font-variant-numeric:tabular-nums}.ds-preview-head strong{color:var(--ink,#2c222d);font-size:0.9375rem}.ds-chart{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;margin-top:12px;padding:10px 10px 8px;border-radius:9px;background:var(--plum,#38253f)}.ds-month{display:grid;gap:5px;text-align:center;color:var(--plum-light,#e7d8e8);font-size:0.6875rem}.ds-strands{display:grid;grid-template-rows:repeat(31,1fr);gap:1px;height:87px;overflow:hidden;border-radius:3px;background:#4b3651}.ds-strands span{border-radius:2px}.ds-incomplete{opacity:0.48}@media(max-width:800px){.ds-preview{padding-inline:19px}}@media(max-width:600px){.ds-preview{padding:12px}.ds-chart{gap:3px;margin-top:8px;padding:7px 6px 6px}.ds-strands{height:63px}}@media(max-width:350px){.ds-month{font-size:0.625rem}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "A warm field notebook",
+    "overview": "Rowbook keeps the next row’s date, yarn color and daily high together with the completion button. The month-by-month blanket preview sits beside that action on wide screens and directly below it on phones. The row log and yarn key form the reference section underneath.",
+    "keyCharacteristics": [
+      "Warm paper and quiet ruled lines frame the reference material.",
+      "Large serif dates make the next row easy to find.",
+      "The dark chart gives the yarn palette room to read."
+    ],
+    "dos": [
+      "Do keep the next row’s date, yarn color, high and completion action together.",
+      "Do pair yarn colors with names in the row details, log and key.",
+      "Do keep one continuous ledger surface with a rule between dates."
+    ]
+  }
+}
