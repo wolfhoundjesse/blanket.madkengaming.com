@@ -40,6 +40,7 @@ function initDb() {
     CREATE INDEX IF NOT EXISTS idx_date ON daily_temperatures(date);
   `)
 
+  new LastCompletedRowService(db).init()
   seedTemperatureRanges()
 }
 

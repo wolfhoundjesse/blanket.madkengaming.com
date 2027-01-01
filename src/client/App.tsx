@@ -13,6 +13,7 @@ import { useEffect, useRef, useState } from 'react'
 import type { DailyTemperature, TemperatureRange } from '@/models'
 import { ThemeToggle } from './ThemeToggle'
 
+type Years = { years: number[]; default_year: number }
 type Progress = { last_knitted_date: string | null }
 type Blanket = { temperatures: DailyTemperature[]; progress: Progress }
 type SaveSource = 'next' | 'log'
@@ -168,6 +169,8 @@ function YarnKey() {
 }
 
 function App() {
+  const [years, setYears] = useState<number[]>([])
+  const [selectedYear, setSelectedYear] = useState<number | null>(null)
   const [blanket, setBlanket] = useState<Blanket | null>(null)
   const [loadFailed, setLoadFailed] = useState(false)
   const [attempt, setAttempt] = useState(0)
@@ -188,19 +191,56 @@ function App() {
   useEffect(() => {
     const controller = new AbortController()
 
-    Promise.all([
-      readJson<DailyTemperature[]>('/api/blanket', controller.signal),
-      readJson<Progress>('/api/last-completed-row', controller.signal),
-    ])
-      .then(([temperatures, progress]) => {
-        setBlanket({ temperatures, progress })
-      })
+    async function load() {
+      let year = selectedYear
+      if (year === null) {
+        const available = await readJson<Years>(
+          '/api/blanket/years',
+          controller.signal,
+        )
+        const linkedYear = Number(
+          new URLSearchParams(window.location.search).get('year'),
+        )
+        year = available.years.includes(linkedYear)
+          ? linkedYear
+          : available.default_year
+        setYears(available.years)
+        setSelectedYear(year)
+        return
+      }
+
+      const [temperatures, progress] = await Promise.all([
+        readJson<DailyTemperature[]>(
+          '/api/blanket?year=' + year,
+          controller.signal,
+        ),
+        readJson<Progress>(
+          '/api/last-completed-row?year=' + year,
+          controller.signal,
+        ),
+      ])
+      if (!controller.signal.aborted) setBlanket({ temperatures, progress })
+    }
+
+    load()
       .catch(() => {
         if (!controller.signal.aborted) setLoadFailed(true)
       })
 
     return () => controller.abort()
-  }, [attempt])
+  }, [attempt, selectedYear])
+
+  function changeYear(nextYear: number) {
+    const url = new URL(window.location.href)
+    url.searchParams.set('year', String(nextYear))
+    window.history.replaceState(null, '', url)
+    setBlanket(null)
+    setLoadFailed(false)
+    setMonthView(undefined)
+    setSaveError(null)
+    setAnnouncement('')
+    setSelectedYear(nextYear)
+  }
 
   async function saveProgress(date: string | null, source: SaveSource) {
     if (savePending.current) return
@@ -214,7 +254,7 @@ function App() {
       const response = await fetch('/api/last-completed-row', {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ last_knitted_date: date }),
+        body: JSON.stringify({ last_knitted_date: date, year }),
       })
 
       if (!response.ok) throw new Error('Unable to save progress')
@@ -269,7 +309,7 @@ function App() {
   }
 
   const temperatures = blanket?.temperatures ?? []
-  const year = temperatures[0]?.year ?? new Date().getFullYear()
+  const year = selectedYear ?? new Date().getFullYear()
   const lastCompleted = blanket?.progress.last_knitted_date
   const next = temperatures.find(
     (row) => !lastCompleted || row.date > lastCompleted,
@@ -380,8 +420,28 @@ function App() {
       </header>
       <main className="page-width workspace" id="main" tabIndex={-1}>
         <div className="page-heading">
-          <h1>{year} Temperature Blanket</h1>
-          <p>Track your rows by daily high and yarn color.</p>
+          <div>
+            <h1>{year} Temperature Blanket</h1>
+            <p>Track your rows by daily high and yarn color.</p>
+          </div>
+          {years.length > 1 && (
+            <div className="month-picker year-picker">
+              <Layers3 aria-hidden="true" size={16} />
+              <select
+                aria-label="Choose Blanket Year"
+                value={year}
+                disabled={saving}
+                onChange={(event) => changeYear(Number(event.target.value))}
+              >
+                {years.map((option) => (
+                  <option key={option} value={option}>
+                    {option}
+                  </option>
+                ))}
+              </select>
+              <ChevronDown aria-hidden="true" size={14} />
+            </div>
+          )}
         </div>
         <div className="sr-only" role="status">
           {announcement}

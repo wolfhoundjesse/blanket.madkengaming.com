@@ -14,4 +14,4 @@ Responsive web app. The main workflow must work on a phone with touch controls a
 
 ## Data and progress
 
-The blanket shows the current year’s recorded temperatures. The last completed date marks that date and all earlier dates complete. Clearing progress removes that marker. The existing Bun API and SQLite database supply the temperatures, yarn colors, and saved progress.
+Each calendar year is its own blanket with its own progress. The app opens the oldest year that still has rows to knit, or the current year when everything is complete, and a year picker appears once there is more than one. The last completed date marks that date and all earlier dates in the same year complete. Clearing progress removes that marker. The existing Bun API and SQLite database supply the temperatures, yarn colors, and saved progress.

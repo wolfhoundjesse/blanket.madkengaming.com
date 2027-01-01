@@ -191,6 +191,11 @@ select {
   padding-block: 41px 22px;
 }
 .page-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: end;
+  gap: 14px;
   margin-block-end: 27px;
 }
 .page-heading h1,
@@ -769,6 +774,9 @@ h2 {
   }
   .month-picker {
     flex: 1;
+  }
+  .year-picker {
+    flex-basis: 100%;
   }
   .month-picker select {
     width: 100%;

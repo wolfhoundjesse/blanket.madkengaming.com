@@ -19,6 +19,13 @@ export class DailyTemperatureService {
       .all(year) as DailyTemperature[]
   }
 
+  async getYears(): Promise<number[]> {
+    const rows = this.db
+      .prepare('SELECT DISTINCT year FROM daily_temperatures ORDER BY year')
+      .all() as { year: number }[]
+    return rows.map((row) => row.year)
+  }
+
   async getLatest(): Promise<DailyTemperature | null> {
     const row = this.db
       .prepare('SELECT * FROM daily_temperatures ORDER BY date DESC LIMIT 1')
