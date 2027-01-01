@@ -124,6 +124,7 @@ Panels have gently rounded corners, with tighter corners on controls and yarn sw
 
 - **Completion and retry buttons.** Use a filled plum button with a check icon for the next row and a bordered paper button for retry. Both have a 44px minimum height and a 150ms color transition. Keep the 2px violet focus outline visible and remove transitions under reduced motion.
 - **Month navigation.** Use a native month select between two 44px arrow buttons. Disable arrows at the ends of the recorded months. The Row log heading includes a 44px shortcut to focus the next unfinished row.
+- **Year picker.** Use the same native select beside the page heading when more than one year exists. At 600px it takes the full width below the heading.
 - **Blanket preview.** Keep twelve labeled month columns with slots for up to 31 dates. Completed daily stripes are solid and unfinished ones use 48% opacity. Show how many recorded rows are left to catch up above the chart.
 - **Row log and yarn key.** Keep labels and values aligned, with color names beside swatches. The log shows a check for completed dates, a ring for pending dates and a text label for the next date. A month with both completed and unfinished rows starts with completed rows collapsed behind a labeled toggle. Months where every recorded row has the same status open with the full list. The last completed entry exposes the Clear action when shown.
 

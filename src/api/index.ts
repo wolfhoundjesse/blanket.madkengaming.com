@@ -28,6 +28,18 @@ const server = serve({
       return Response.json(temperatures)
     },
 
+    // Years to choose from, and the one to open first: the oldest blanket that
+    // still has rows to knit, otherwise the current year.
+    '/api/blanket/years': {
+      async GET() {
+        const currentYear = new Date().getFullYear()
+        const recorded = await dailyTemperatureService.getYears()
+        const years = [...new Set([...recorded, currentYear])].sort((a, b) => a - b)
+        const default_year = lastCompletedRowService.getFirstUnfinishedYear() ?? currentYear
+        return Response.json({ years, default_year })
+      },
+    },
+
     '/api/blanket/latest': {
       async GET() {
         const latest = await dailyTemperatureService.getLatest()
@@ -48,25 +60,38 @@ const server = serve({
 
     // Last completed row routes
     '/api/last-completed-row': {
-      GET: async () => {
-        const row = lastCompletedRowService.get()
-        return Response.json(row || { last_knitted_date: null })
+      GET: async (req: Request) => {
+        const yearParam = new URL(req.url).searchParams.get('year')
+        const year = yearParam ? Number(yearParam) : new Date().getFullYear()
+        if (!Number.isInteger(year)) {
+          return Response.json({ error: 'Invalid year parameter' }, { status: 400 })
+        }
+        return Response.json(
+          lastCompletedRowService.get(year) ?? { year, last_knitted_date: null },
+        )
       },
       PUT: async (req: Request) => {
-        const body = await req.json()
-        const { last_knitted_date } = body
+        const { last_knitted_date: date, year: requestedYear } = await req.json()
 
-        if (last_knitted_date !== null && typeof last_knitted_date !== 'string') {
+        if (date !== null && !(typeof date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(date))) {
           return Response.json(
-            { error: 'last_knitted_date must be a string or null' },
-            { status: 400 }
+            { error: 'last_knitted_date must be a YYYY-MM-DD string or null' },
+            { status: 400 },
           )
         }
 
-        lastCompletedRowService.set(last_knitted_date)
-        const updated = lastCompletedRowService.get()
+        // Pages opened before progress was split by year send only the date.
+        // Clearing has no date to go by, so it must name the year.
+        const year = requestedYear ?? (date ? Number(date.slice(0, 4)) : null)
+        if (!Number.isInteger(year) || (date && Number(date.slice(0, 4)) !== year)) {
+          return Response.json(
+            { error: 'year is required and must match last_knitted_date' },
+            { status: 400 },
+          )
+        }
 
-        return Response.json(updated || { last_knitted_date: null })
+        lastCompletedRowService.set(year, date)
+        return Response.json(lastCompletedRowService.get(year))
       },
     },
 
